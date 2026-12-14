@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.9.12",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.12/pulse-1.9.12.apk",
-  "notes": "Tap the poster to switch between cover art and the FFT spectrum."
+  "versionCode": 24,
+  "versionName": "1.9.13",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.13/pulse-1.9.13.apk",
+  "notes": "Android 13-15 compatibility: notification permission, all-files access, edge-to-edge insets."
 }
