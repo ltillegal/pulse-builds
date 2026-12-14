@@ -1,6 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.9.13",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.13/pulse-1.9.13.apk",
-  "notes": "Android 13-15 compatibility: notification permission, all-files access, edge-to-edge insets."
+  "versionCode": 25,
+  "versionName": "1.9.14",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.14/pulse-1.9.14.apk",
+  "sha256": "9ad09fa5861a6d39ffa6288c904a667714db82ac9ca5da805d32f6b7cf5090f4",
+  "notes": "Audit fixes: playback stats survive rescans, audio focus/noisy handling, CUE seek, checksum-verified updates."
 }
