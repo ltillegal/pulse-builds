@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.6/pulse-1.6.apk",
-  "notes": "Library categories, sorting, smart lists, artwork extraction."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.7/pulse-1.7.apk",
+  "notes": "Poweramp-style library navigation: category list, drill-down, A-Z, format badges."
 }
