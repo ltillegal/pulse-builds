@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.9.15",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.15/pulse-1.9.15.apk",
-  "sha256": "a14958db5970a1c9252b5bf135400a87702c66da389b5a058fc03c8473f6cf07",
-  "notes": "Fallback player runs in a foreground service; optional release signing."
+  "versionCode": 27,
+  "versionName": "1.9.16",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.16/pulse-1.9.16.apk",
+  "sha256": "67e70e85aaf737256b6cdec55440bc23de85624652ad201e8f49fbf6e8d7d290",
+  "notes": "Localised storage labels, scan error; A-Z and folder tree fixes."
 }
