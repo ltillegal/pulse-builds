@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.3/pulse-1.3.apk",
-  "notes": "Renamed to OverSound."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.4/pulse-1.4.apk",
+  "notes": "Artwork placeholders and loader fallback."
 }
