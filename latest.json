@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.9.10",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.10/pulse-1.9.10.apk",
-  "notes": "Rounded cards, pill search field, rounded navigation and mini player."
+  "versionCode": 22,
+  "versionName": "1.9.11",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.11/pulse-1.9.11.apk",
+  "notes": "FFT spectrum in the player, modelled on LudensScope (log bands, Hann window, peaks)."
 }
