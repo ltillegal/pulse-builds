@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.9.16",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.16/pulse-1.9.16.apk",
-  "sha256": "67e70e85aaf737256b6cdec55440bc23de85624652ad201e8f49fbf6e8d7d290",
-  "notes": "Localised storage labels, scan error; A-Z and folder tree fixes."
+  "versionCode": 28,
+  "versionName": "1.9.17",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.17/pulse-1.9.17.apk",
+  "sha256": "674d877c8c499864bc1d63e576af8b9d2589ad65fcdc3a15e071ebd486847a63",
+  "notes": "Clearer update failure messages."
 }
