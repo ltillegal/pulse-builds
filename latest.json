@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.1/pulse-1.9.1.apk",
-  "notes": "Tag encoding selector with instant rescan."
+  "versionCode": 13,
+  "versionName": "1.9.2",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.2/pulse-1.9.2.apk",
+  "notes": "APE/WMA playback fallback; WavPack and other loose formats listed."
 }
