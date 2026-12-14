@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.8/pulse-1.8.apk",
-  "notes": "Cyrillic: CP1251 CUE sheets, mojibake tag repair, Cyrillic A-Z index."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9/pulse-1.9.apk",
+  "notes": "Persian (Farsi) language with RTL layout."
 }
