@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.9.3",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.3/pulse-1.9.3.apk",
-  "notes": "FLAC bit depth and sample rate shown in the library."
+  "versionCode": 15,
+  "versionName": "1.9.4",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.4/pulse-1.9.4.apk",
+  "notes": "APE/WMA play with a real media session: notification and lock-screen controls."
 }
