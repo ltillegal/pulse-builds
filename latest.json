@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.9.11",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.11/pulse-1.9.11.apk",
-  "notes": "FFT spectrum in the player, modelled on LudensScope (log bands, Hann window, peaks)."
+  "versionCode": 23,
+  "versionName": "1.9.12",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.12/pulse-1.9.12.apk",
+  "notes": "Tap the poster to switch between cover art and the FFT spectrum."
 }
