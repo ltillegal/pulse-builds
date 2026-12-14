@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.9.19",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.19/pulse-1.9.19.apk",
-  "sha256": "4004edffa8e7270443c696927e30cb215d01644cf8e8c636bf73e8bf1139f644",
-  "notes": "Signature check works on Android 8 too; update failure messages."
+  "versionCode": 31,
+  "versionName": "1.9.20",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.20/pulse-1.9.20.apk",
+  "sha256": "7a34c3285c8004372b39199641f70387eabe631c6cb25d4654e10af127cc76b9",
+  "notes": "Update flow verified on Android 8."
 }
