@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.4/pulse-1.4.apk",
-  "notes": "Artwork placeholders and loader fallback."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.6/pulse-1.6.apk",
+  "notes": "Library categories, sorting, smart lists, artwork extraction."
 }
