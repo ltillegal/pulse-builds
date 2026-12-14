@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.9.6",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.6/pulse-1.9.6.apk",
-  "notes": "m3u import, queue screen, playlist rename/reorder/delete."
+  "versionCode": 18,
+  "versionName": "1.9.7",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.7/pulse-1.9.7.apk",
+  "notes": "Equalizer with device presets and 5 bands."
 }
