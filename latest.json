@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9/pulse-1.9.apk",
-  "notes": "Persian (Farsi) language with RTL layout."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.10/pulse-1.10.apk",
+  "notes": "Tag encoding selector (Auto / UTF-8 / Windows-1251 / KOI8-R) with instant rescan."
 }
