@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.9.4",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.4/pulse-1.9.4.apk",
-  "notes": "APE/WMA play with a real media session: notification and lock-screen controls."
+  "versionCode": 16,
+  "versionName": "1.9.5",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.5/pulse-1.9.5.apk",
+  "notes": "Folder tree navigation and multi-select in the library."
 }
