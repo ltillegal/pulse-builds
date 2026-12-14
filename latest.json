@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.9.7",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.7/pulse-1.9.7.apk",
-  "notes": "Equalizer with device presets and 5 bands."
+  "versionCode": 19,
+  "versionName": "1.9.8",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.8/pulse-1.9.8.apk",
+  "notes": "ReplayGain: FLAC and MP3 tags, optional level matching."
 }
