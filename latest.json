@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.9.2",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.2/pulse-1.9.2.apk",
-  "notes": "APE/WMA playback fallback; WavPack and other loose formats listed."
+  "versionCode": 14,
+  "versionName": "1.9.3",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.3/pulse-1.9.3.apk",
+  "notes": "FLAC bit depth and sample rate shown in the library."
 }
