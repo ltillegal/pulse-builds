@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.9.22",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.22/pulse-1.9.22.apk",
-  "sha256": "ea6ea9dca3d1eaf0ff6a7d00fcdb3b542c390c651225c615bb5edd94ea4c1897",
-  "notes": "First release-signed build. Older debug-signed installs need one reinstall."
+  "versionCode": 34,
+  "versionName": "1.9.23",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.23/pulse-1.9.23.apk",
+  "sha256": "d4146923c98875ce70f23f3bb507620de929118d0e76897a8745b163d07d1225",
+  "notes": "ALAC (.m4a on Android 8) via bundled FFmpeg decoder."
 }
