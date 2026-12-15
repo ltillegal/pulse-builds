@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.9.20",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.20/pulse-1.9.20.apk",
-  "sha256": "7a34c3285c8004372b39199641f70387eabe631c6cb25d4654e10af127cc76b9",
-  "notes": "Update flow verified on Android 8."
+  "versionCode": 33,
+  "versionName": "1.9.22",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.22/pulse-1.9.22.apk",
+  "sha256": "ea6ea9dca3d1eaf0ff6a7d00fcdb3b542c390c651225c615bb5edd94ea4c1897",
+  "notes": "First release-signed build. Older debug-signed installs need one reinstall."
 }
