@@ -1,14 +1,14 @@
 {
-  "versionCode": 55,
-  "versionName": "1.9.44",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.44/OndaPlayer-1.9.44.apk",
-  "sha256": "a09e85f79c50e0f39ad7171b27883ec8907df9f9ff11f67117ba74c6b54ed3a3",
-  "notes": "Donate label now says 'Donate from €2' (PayPal default €2, any larger amount possible).",
+  "versionCode": 56,
+  "versionName": "1.9.45",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.45/OndaPlayer-1.9.45.apk",
+  "sha256": "e280c34fe087d3914884edb5778c34bbc312d0be52d0bf13c608713df16d11c6",
+  "notes": "New Player button in the bottom navigation. iOS: the mini player now sits above the tab bar, so the tabs stay tappable while music is playing.",
   "ios": {
-    "versionCode": 13,
-    "versionName": "1.12",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.12/OndaPlayer-1.12.ipa",
-    "sha256": "53bff07b2ef511970113f76d643eec403ee26ecf3880f56ef39a4639672136ed",
-    "notes": "OndaPlayer 1.12: Donate label now says 'Donate from €2'."
+    "versionCode": 14,
+    "versionName": "1.13",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.13/OndaPlayer-1.13.ipa",
+    "sha256": "07cb3fa09ed334a5c9e44418b559dabae40b65d4427088aac9001d22a56788f7",
+    "notes": "OndaPlayer 1.13: new Player tab with the now-playing screen and an empty state. The mini player no longer blocks the tab bar."
   }
 }
