@@ -3,5 +3,12 @@
   "versionName": "1.9.34",
   "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.34/pulse-1.9.34.apk",
   "sha256": "e0a9d7bf11459bcc226362b530be971c1ae8881aef561dfb1b89d8eb68c8977a",
-  "notes": "Automatic update check now shows a one-tap update prompt; checks again on resume."
+  "notes": "Automatic update check now shows a one-tap update prompt; checks again on resume.",
+  "ios": {
+    "versionCode": 4,
+    "versionName": "1.3",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.3/Pulse-1.3.ipa",
+    "sha256": "dd23558baaceaf4129578d8ddef7acad4e3b9bf9c0473f65a426a8b1ffa9f864",
+    "notes": "iOS 1.3: update check, FFT visualizer, equalizer, ReplayGain, crossfade and nine languages."
+  }
 }
