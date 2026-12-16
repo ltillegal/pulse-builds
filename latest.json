@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.9.31",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.31/pulse-1.9.31.apk",
-  "sha256": "41a17583c67dfff534a25bff2a28aca5ba86d2dc0918bdabf1c301fb591ba5b5",
-  "notes": "New languages: Spanish, Portuguese, Chinese, Polish, Ukrainian, Hindi. Scan cancellation fix."
+  "versionCode": 43,
+  "versionName": "1.9.32",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.32/pulse-1.9.32.apk",
+  "sha256": "e98334bca3f42ef622c6358148be18a17d1eaa67a90a3f86c78f35d955dd96bc",
+  "notes": "Localization terminology aligned with Poweramp."
 }
