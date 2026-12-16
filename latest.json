@@ -1,14 +1,14 @@
 {
-  "versionCode": 53,
-  "versionName": "1.9.42",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.42/OndaPlayer-1.9.42.apk",
-  "sha256": "8b8cac715bcc737971a3227e744cd9fa9a4822ea1e70821246b9254ed3be4ebb",
-  "notes": "For tracks without a genre tag OndaPlayer now looks up the genre online (iTunes Search API, by title/artist/album) and uses it for the label and genre corridor. Results are cached; toggle in Settings -> Visual (on by default).",
+  "versionCode": 54,
+  "versionName": "1.9.43",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.43/OndaPlayer-1.9.43.apk",
+  "sha256": "e3cec3e2471dfcedeb2b35f6052f28044370808df77521052e0606665c28d6ab",
+  "notes": "Settings -> Support now has a Donate link (PayPal), also linked from the website. All features remain free; no Free/Full tiers.",
   "ios": {
-    "versionCode": 11,
-    "versionName": "1.10",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.10/OndaPlayer-1.10.ipa",
-    "sha256": "d2af050fd9e5b74df60c3ff8dd09f28ca4bd9107277b15ea1d7e144ab545c033",
-    "notes": "OndaPlayer 1.10: online genre lookup for tagless tracks (iTunes Search API); the resolved genre drives the label and corridor and is cached. Visual -> Look up genre online."
+    "versionCode": 12,
+    "versionName": "1.11",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.11/OndaPlayer-1.11.ipa",
+    "sha256": "54b158503e97e2653334748971e07a76aeb4100074ee070d45a299d2c544d993",
+    "notes": "OndaPlayer 1.11: Settings -> Support now has a Donate link (PayPal). All features remain free."
   }
 }
