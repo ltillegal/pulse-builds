@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.9.25",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.25/pulse-1.9.25.apk",
-  "sha256": "f6b8a4cec039a339c6c5d916a1f09afb9ca1f187c9a3c130aed19d71667766ce",
-  "notes": "Fallback queue continuity; artwork extraction fixes; CUE last-track guard."
+  "versionCode": 37,
+  "versionName": "1.9.26",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.26/pulse-1.9.26.apk",
+  "sha256": "48f83e1dbb6c85d843de074d536b575c1f310bf9d5d3b757e89de4761a602990",
+  "notes": "Redesigned now-playing screen (Poweramp-style): blurred backdrop, elevated art, action chips, visualizer toggle."
 }
