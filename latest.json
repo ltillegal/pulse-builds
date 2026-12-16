@@ -1,14 +1,14 @@
 {
-  "versionCode": 52,
-  "versionName": "1.9.41",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.41/OndaPlayer-1.9.41.apk",
-  "sha256": "c6cad7d6f8049c086c9ad0e57e4154a1554507c309071106ef3ebecd446d99b9",
-  "notes": "New Visual section in Settings: Sleeve on track and Curve inside sleeve. Curve inside sleeve keeps the live curve strictly within the amber genre corridor (on by default).",
+  "versionCode": 53,
+  "versionName": "1.9.42",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.42/OndaPlayer-1.9.42.apk",
+  "sha256": "8b8cac715bcc737971a3227e744cd9fa9a4822ea1e70821246b9254ed3be4ebb",
+  "notes": "For tracks without a genre tag OndaPlayer now looks up the genre online (iTunes Search API, by title/artist/album) and uses it for the label and genre corridor. Results are cached; toggle in Settings -> Visual (on by default).",
   "ios": {
-    "versionCode": 10,
-    "versionName": "1.9",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.9/OndaPlayer-1.9.ipa",
-    "sha256": "8173aed7e1a80e9fc9dbe8b468d3f218a4afe7612192783c3c8e4bf26dc84472",
-    "notes": "OndaPlayer 1.9: Visual section with Sleeve on track and Curve inside sleeve (on by default) — the live curve stays inside the genre corridor."
+    "versionCode": 11,
+    "versionName": "1.10",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.10/OndaPlayer-1.10.ipa",
+    "sha256": "d2af050fd9e5b74df60c3ff8dd09f28ca4bd9107277b15ea1d7e144ab545c033",
+    "notes": "OndaPlayer 1.10: online genre lookup for tagless tracks (iTunes Search API); the resolved genre drives the label and corridor and is cached. Visual -> Look up genre online."
   }
 }
