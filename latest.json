@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.9.26",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.26/pulse-1.9.26.apk",
-  "sha256": "48f83e1dbb6c85d843de074d536b575c1f310bf9d5d3b757e89de4761a602990",
-  "notes": "Redesigned now-playing screen (Poweramp-style): blurred backdrop, elevated art, action chips, visualizer toggle."
+  "versionCode": 38,
+  "versionName": "1.9.27",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.27/pulse-1.9.27.apk",
+  "sha256": "9027ef80cde1700a23872e18f771a6291f1dcf3d22e82edafde32d26ca797221",
+  "notes": "Thin seek bar with a small thumb."
 }
