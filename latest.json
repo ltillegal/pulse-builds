@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
-  "versionName": "1.9.36",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.36/OndaPlayer-1.9.36.apk",
-  "sha256": "dfeaa2bf9feb44acad54f9727fbcb446e13ce413db53524c0b8dc0df33c297e9",
-  "notes": "Smooth spectrum wave instead of bars, album sleeve removed from the player, genre from tags with the LudensScope genre reference corridor. Rescan the library once to fill genres from tags.",
+  "versionCode": 48,
+  "versionName": "1.9.37",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.37/OndaPlayer-1.9.37.apk",
+  "sha256": "e8139e407163dff8a03ae7269325f7387e6ee6a176b03a5dd131da207de48451",
+  "notes": "Android: system Back now closes the player and queue, and returns from genre/category lists instead of leaving the app.",
   "ios": {
     "versionCode": 6,
     "versionName": "1.5",
