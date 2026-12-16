@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "1.9.32",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.32/pulse-1.9.32.apk",
-  "sha256": "e98334bca3f42ef622c6358148be18a17d1eaa67a90a3f86c78f35d955dd96bc",
-  "notes": "Localization terminology aligned with Poweramp."
+  "versionCode": 44,
+  "versionName": "1.9.33",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.33/pulse-1.9.33.apk",
+  "sha256": "4ebe9cc4b1233aad497a4bdde5c1d86b1dd76ead992aeca531c73a9112f2bc83",
+  "notes": "Automatic update check now shows a one-tap update prompt; checks again on resume."
 }
