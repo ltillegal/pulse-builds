@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.9.28",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.28/pulse-1.9.28.apk",
-  "sha256": "194e7c175ff855c6eb07a81a1db602c503928d557c19918c118c4be7c4987073",
-  "notes": "Equalizer sliders match the thin seek bar."
+  "versionCode": 40,
+  "versionName": "1.9.29",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.29/pulse-1.9.29.apk",
+  "sha256": "1ae2e4ece2542d61ff81110f78f12a08046e7f55029e8bdab2d2311570fdbd54",
+  "notes": "QA pass: deprecated icon replaced; lint 0 errors."
 }
