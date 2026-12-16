@@ -1,14 +1,14 @@
 {
-  "versionCode": 50,
-  "versionName": "1.9.39",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.39/OndaPlayer-1.9.39.apk",
-  "sha256": "e7c80f44d6a0d206fd4721f43cee18e8a1b5993621e645a11c205894e7b12f92",
-  "notes": "New option Sleeve on track (on by default): the album cover is shown as a semi-transparent layer behind the wave; without artwork the wave is shown alone.",
+  "versionCode": 51,
+  "versionName": "1.9.40",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.40/OndaPlayer-1.9.40.apk",
+  "sha256": "52c6fa8b305a7bd28102dfa1ac296fb97daf30b43a4cc3a5f3a198bb270111b8",
+  "notes": "The genre corridor now follows the live level again (LudensScope GENRES style), so the live curve sits inside the amber sleeve.",
   "ios": {
-    "versionCode": 8,
-    "versionName": "1.7",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.7/OndaPlayer-1.7.ipa",
-    "sha256": "355e7d33b88a6e1a4edbba8bfa6fe35c748fb3a7c4030d76604c37daf5374311",
-    "notes": "OndaPlayer 1.7: new Sleeve on track option (on by default) — album cover semi-transparent behind the wave, wave alone without artwork."
+    "versionCode": 9,
+    "versionName": "1.8",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.8/OndaPlayer-1.8.ipa",
+    "sha256": "6808201bed84f1eef7a3f75d5d16b0dbe57d51048cb6160e15a94aac5d6f09bd",
+    "notes": "OndaPlayer 1.8: the genre corridor follows the live level again so the live curve sits inside it."
   }
 }
