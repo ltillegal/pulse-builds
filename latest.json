@@ -1,14 +1,14 @@
 {
-  "versionCode": 45,
-  "versionName": "1.9.34",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.34/pulse-1.9.34.apk",
-  "sha256": "e0a9d7bf11459bcc226362b530be971c1ae8881aef561dfb1b89d8eb68c8977a",
-  "notes": "Automatic update check now shows a one-tap update prompt; checks again on resume.",
+  "versionCode": 46,
+  "versionName": "1.9.35",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.35/OndaPlayer-1.9.35.apk",
+  "sha256": "2a7d355350f9cdaee4b4583233608717e756ba39252d439a07fd1cae463ef7ca",
+  "notes": "Renamed to OndaPlayer. Automatic update checks now show a one-tap prompt.",
   "ios": {
-    "versionCode": 4,
-    "versionName": "1.3",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.3/Pulse-1.3.ipa",
-    "sha256": "f7bcb8e19947f0d8f23e0101a3bbb40dee41cc5f574dd1fd9647e13e76618bd6",
-    "notes": "iOS 1.3: update check, FFT visualizer, equalizer, ReplayGain, crossfade and nine languages."
+    "versionCode": 5,
+    "versionName": "1.4",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.4/OndaPlayer-1.4.ipa",
+    "sha256": "05daf739ffa2a4426a9165a191e307d5894e2c9a29839bd63134a34365a2d8c0",
+    "notes": "OndaPlayer 1.4: renamed app, update check, FFT visualizer, equalizer, ReplayGain, crossfade and nine languages."
   }
 }
