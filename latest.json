@@ -1,14 +1,14 @@
 {
-  "versionCode": 54,
-  "versionName": "1.9.43",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.43/OndaPlayer-1.9.43.apk",
-  "sha256": "e3cec3e2471dfcedeb2b35f6052f28044370808df77521052e0606665c28d6ab",
-  "notes": "Settings -> Support now has a Donate link (PayPal), also linked from the website. All features remain free; no Free/Full tiers.",
+  "versionCode": 55,
+  "versionName": "1.9.44",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.44/OndaPlayer-1.9.44.apk",
+  "sha256": "a09e85f79c50e0f39ad7171b27883ec8907df9f9ff11f67117ba74c6b54ed3a3",
+  "notes": "Donate label now says 'Donate from €2' (PayPal default €2, any larger amount possible).",
   "ios": {
-    "versionCode": 12,
-    "versionName": "1.11",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.11/OndaPlayer-1.11.ipa",
-    "sha256": "54b158503e97e2653334748971e07a76aeb4100074ee070d45a299d2c544d993",
-    "notes": "OndaPlayer 1.11: Settings -> Support now has a Donate link (PayPal). All features remain free."
+    "versionCode": 13,
+    "versionName": "1.12",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.12/OndaPlayer-1.12.ipa",
+    "sha256": "53bff07b2ef511970113f76d643eec403ee26ecf3880f56ef39a4639672136ed",
+    "notes": "OndaPlayer 1.12: Donate label now says 'Donate from €2'."
   }
 }
