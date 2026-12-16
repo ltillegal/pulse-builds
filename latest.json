@@ -1,14 +1,14 @@
 {
-  "versionCode": 48,
-  "versionName": "1.9.37",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.37/OndaPlayer-1.9.37.apk",
-  "sha256": "e8139e407163dff8a03ae7269325f7387e6ee6a176b03a5dd131da207de48451",
-  "notes": "Android: system Back now closes the player and queue, and returns from genre/category lists instead of leaving the app.",
+  "versionCode": 49,
+  "versionName": "1.9.38",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.38/OndaPlayer-1.9.38.apk",
+  "sha256": "046778ae73671657bb86ec751ebd3b237d720efc13dd91b9f9bb95fc5fda15a0",
+  "notes": "The genre corridor is now a static reference wave (LudensScope GENRES style): it no longer follows the live level; only the live spectrum wave moves.",
   "ios": {
-    "versionCode": 6,
-    "versionName": "1.5",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.5/OndaPlayer-1.5.ipa",
-    "sha256": "7086cf64d36da7b39e40fe6baa49dbb50ce401609a529fbed1fbc641e3eebc72",
-    "notes": "OndaPlayer 1.5: smooth spectrum wave, genre from tags with the LudensScope reference corridor, no album sleeve in the player."
+    "versionCode": 7,
+    "versionName": "1.6",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.6/OndaPlayer-1.6.ipa",
+    "sha256": "2a81190a30e41d5cb46af6d6faf2ce6b59b47bbc237c0fcf22bf4f4632279702",
+    "notes": "OndaPlayer 1.6: the LudensScope genre corridor is now static; the live spectrum wave still moves."
   }
 }
