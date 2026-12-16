@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "1.9.33",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.33/pulse-1.9.33.apk",
-  "sha256": "4ebe9cc4b1233aad497a4bdde5c1d86b1dd76ead992aeca531c73a9112f2bc83",
+  "versionCode": 45,
+  "versionName": "1.9.34",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.34/pulse-1.9.34.apk",
+  "sha256": "e0a9d7bf11459bcc226362b530be971c1ae8881aef561dfb1b89d8eb68c8977a",
   "notes": "Automatic update check now shows a one-tap update prompt; checks again on resume."
 }
