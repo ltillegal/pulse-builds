@@ -1,9 +1,9 @@
 {
-  "versionCode": 57,
-  "versionName": "1.9.46",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.46/OndaPlayer-1.9.46.apk",
-  "sha256": "121f67d6766654e7e37a53e545b8cee4e0bb2e7847986c098726df80e123bb3f",
-  "notes": "Android Free/Full split. Full adds the equalizer, ReplayGain, crossfade, online genre lookup, Sleeve on track and Curve inside sleeve; unlock it in Settings -> Full. iOS stays fully free.",
+  "versionCode": 58,
+  "versionName": "1.9.47",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.47/OndaPlayer-1.9.47.apk",
+  "sha256": "0c6487a3cf22af8652d92583a1bfefadd368eff862d13b44d810b658831da30b",
+  "notes": "Fixed tapped-through overlays: tapping the wave or empty areas of the player and queue no longer starts a track from the list behind. The Free/Full split is unchanged.",
   "ios": {
     "versionCode": 14,
     "versionName": "1.13",
