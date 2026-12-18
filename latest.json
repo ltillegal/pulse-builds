@@ -1,9 +1,9 @@
 {
-  "versionCode": 56,
-  "versionName": "1.9.45",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.45/OndaPlayer-1.9.45.apk",
-  "sha256": "e280c34fe087d3914884edb5778c34bbc312d0be52d0bf13c608713df16d11c6",
-  "notes": "New Player button in the bottom navigation. iOS: the mini player now sits above the tab bar, so the tabs stay tappable while music is playing.",
+  "versionCode": 57,
+  "versionName": "1.9.46",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.46/OndaPlayer-1.9.46.apk",
+  "sha256": "121f67d6766654e7e37a53e545b8cee4e0bb2e7847986c098726df80e123bb3f",
+  "notes": "Android Free/Full split. Full adds the equalizer, ReplayGain, crossfade, online genre lookup, Sleeve on track and Curve inside sleeve; unlock it in Settings -> Full. iOS stays fully free.",
   "ios": {
     "versionCode": 14,
     "versionName": "1.13",
