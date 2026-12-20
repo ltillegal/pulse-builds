@@ -1,9 +1,9 @@
 {
-  "versionCode": 61,
-  "versionName": "1.9.50",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.50/OndaPlayer-1.9.50.apk",
-  "sha256": "d6978e6dfd60144dc7e93ec50d1e3b062c89cdafd21009a3f204ed0917cec890",
-  "notes": "Bars and VU visual modes are now Android Full extras; Wave stays free. Includes the 1.9.49 playback and library fixes.",
+  "versionCode": 62,
+  "versionName": "1.9.51",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.51/OndaPlayer-1.9.51.apk",
+  "sha256": "6a85c020babb10de26dc4d82e2370f13d98fc4f20588e21ada6f8bc803f9114f",
+  "notes": "Fixed the equalizer: it now attaches to the active ExoPlayer audio session instead of an unused session. Includes the 1.9.50 Bars/VU Full gating and all 1.9.49 fixes.",
   "ios": {
     "versionCode": 16,
     "versionName": "1.15",
