@@ -1,14 +1,14 @@
 {
-  "versionCode": 59,
-  "versionName": "1.9.48",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.48/OndaPlayer-1.9.48.apk",
-  "sha256": "c9936b99f93c97ca6cdb86f3c1c1ebd210d47954099680362d30137d7d7fe7c1",
-  "notes": "New full-screen Playlist with sort and drag reorder, five-key tape deck, Wave/Bars/VU visual modes, cold-start restore, and background-scan fixes. The Free/Full split is unchanged.",
+  "versionCode": 60,
+  "versionName": "1.9.49",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.49/OndaPlayer-1.9.49.apk",
+  "sha256": "8784f839bda8bf8b2d6b66d4529cc14566af7a56bf49a7151e6b95e581da4b4f",
+  "notes": "Fixed duplicate queue advance in fallback playback and stopped recreating the library Flow on every recomposition.",
   "ios": {
-    "versionCode": 15,
-    "versionName": "1.14",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.14/OndaPlayer-1.14.ipa",
-    "sha256": "b85a853958a106e7b08d69d2177f85c7aa6ff7c0dd117f2f6dd5df481b139580",
-    "notes": "OndaPlayer 1.14: Playlist, five-key tape deck, Wave/Bars/VU, cold-start restore, background library check and the MusicBrainz → iTunes → Wikipedia genre chain."
+    "versionCode": 16,
+    "versionName": "1.15",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.15/OndaPlayer-1.15.ipa",
+    "sha256": "c217f5f0bbb4663b42267c52476d063a0e4cc6f97516cb61eb7158926ca730fa",
+    "notes": "OndaPlayer 1.15: playback rebuilds the audio graph and resumes after a system media-services reset."
   }
 }
