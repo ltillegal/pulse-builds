@@ -1,14 +1,14 @@
 {
-  "versionCode": 58,
-  "versionName": "1.9.47",
-  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.47/OndaPlayer-1.9.47.apk",
-  "sha256": "0c6487a3cf22af8652d92583a1bfefadd368eff862d13b44d810b658831da30b",
-  "notes": "Fixed tapped-through overlays: tapping the wave or empty areas of the player and queue no longer starts a track from the list behind. The Free/Full split is unchanged.",
+  "versionCode": 59,
+  "versionName": "1.9.48",
+  "apkUrl": "https://github.com/ltillegal/pulse-builds/releases/download/v1.9.48/OndaPlayer-1.9.48.apk",
+  "sha256": "c9936b99f93c97ca6cdb86f3c1c1ebd210d47954099680362d30137d7d7fe7c1",
+  "notes": "New full-screen Playlist with sort and drag reorder, five-key tape deck, Wave/Bars/VU visual modes, cold-start restore, and background-scan fixes. The Free/Full split is unchanged.",
   "ios": {
-    "versionCode": 14,
-    "versionName": "1.13",
-    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.13/OndaPlayer-1.13.ipa",
-    "sha256": "07cb3fa09ed334a5c9e44418b559dabae40b65d4427088aac9001d22a56788f7",
-    "notes": "OndaPlayer 1.13: new Player tab with the now-playing screen and an empty state. The mini player no longer blocks the tab bar."
+    "versionCode": 15,
+    "versionName": "1.14",
+    "ipaUrl": "https://github.com/ltillegal/pulse-builds/releases/download/ios-1.14/OndaPlayer-1.14.ipa",
+    "sha256": "b85a853958a106e7b08d69d2177f85c7aa6ff7c0dd117f2f6dd5df481b139580",
+    "notes": "OndaPlayer 1.14: Playlist, five-key tape deck, Wave/Bars/VU, cold-start restore, background library check and the MusicBrainz → iTunes → Wikipedia genre chain."
   }
 }
